@@ -22,7 +22,7 @@ export default function Navbar() {
         {(user?.role === 'admin' || user?.role === 'staff') && (
           <Link to="/admin" className={isActive('/admin')}>Admin Panel</Link>
         )}
-        <span style={{ color: '#94a3b8', fontSize: '0.8rem', padding: '0 8px' }}>
+        <span style={{ color: 'rgba(255,255,255,0.7)', fontSize: '0.82rem', padding: '0 8px', fontWeight: 500 }}>
           {user?.name} ({user?.role})
         </span>
         <button onClick={logout}>Logout</button>
