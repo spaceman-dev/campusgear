@@ -1,0 +1,19 @@
+{
+  "name": "campusgear",
+  "version": "1.0.0",
+  "description": "CampusGear — College Equipment Lending Portal",
+  "scripts": {
+    "seed": "node seed.js",
+    "install:all": "cd gateway && npm install && cd ../services/auth-service && npm install && cd ../equipment-service && npm install && cd ../booking-service && npm install && cd ../../frontend && npm install",
+    "start:auth": "cd services/auth-service && node server.js",
+    "start:equipment": "cd services/equipment-service && node server.js",
+    "start:booking": "cd services/booking-service && node server.js",
+    "start:gateway": "cd gateway && node server.js",
+    "start:frontend": "cd frontend && npm start"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^17.4.2",
+    "mongoose": "^7.8.0"
+  }
+}
